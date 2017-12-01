@@ -1,0 +1,16 @@
+Below are the main factors that we need to focus on to start career as a [Freelance Technician](https://www.fieldengineer.com/blogs/keys-success-freelance-technician/)
+1. Life as an expert goes with an extensive measure of flexibility yet also with its own specific course of action of challenges – finding tireless work, keeping a couple of clients merry immediately and so far putting aside a couple of minutes for your own particular life are just a few the obstructions that any master in an industry faces. Everything thought of it as can be an amazingly lucrative and repaying way to deal with work once the clients start coming in. As you start down the best approach to self-sufficiency, consider these tips for working up and keeping up your reputation. 
+
+2. What might you have the capacity to give that rises up out of your opponents? It isn't adequate to know the organizations you offer—you should know your claim to fame and target publicize in perspective of what makes you especially you. 
+
+3. Treat every client like they are your unparalleled. If an open deliberation rises, work to settle the issue neighborly. Hand over assignments on time. Charge nicely for your work. Be a solid master and your positive reputation will go before you. 
+
+4. You ought to have an online proximity, both through a website and through electronic informal communication frameworks that fit your industry and individual brand. Insinuated clients should have the ability to find you quickly online by name, and complete outcasts ought to uncover you while doing principal checks for your industry in your general region. 
+
+5. Exhibit the world your capacity through a specialist substance. This could be video content in stages like YouTube or Vine, or microblogging on goals like Twitter. You should moreover consider guest blogging for other industry goals or give expert assessments to various circulations. 
+
+6. This may give off an impression of being stunning to getting your legally binding specialist reputation off the ground, in any case, if you go up against an unnecessary measure of work too quickly, it could invert release. In like way, if you say "yes" to an occupation that isn't by and large in your specific subject, your opportunity to have beset clients (and fundamentally more stress for yourself). Take an out when you require it and stay focused on the work that will really impact you to shimmer. 
+
+7. Give yourself days off. Attempt to leave your work at a particular time each day. Make a point to eat, work out, and rest. These things will keep you restored and will empower you to perform better. 
+
+8. Ceaselessly be watchful for ways to deal with an interface with potential clients, both up close and personal and on the web. Remain up with the most recent on work stages like Field Nation and electronic person to person communication districts like LinkedIn. Never abandon the chance to familiarize yourself with someone else. Keep business cards on you. You never know when the person by you in line for coffee could change into your next huge client.
