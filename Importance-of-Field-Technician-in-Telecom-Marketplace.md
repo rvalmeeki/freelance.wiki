@@ -1,0 +1,11 @@
+Before plunging profound into the outsourcing scene, we should think about freelance counseling or crafted by a freelance technician. The freelance technician knew as freelance PC technicians or a freelancer taking a shot at a few tasks. They for the most part charge on venture based, for instance, a freelance substance author takes a shot at an undertaking premise or pay per article or blog premise, subsequent to finishing the work when he or she presents the customer typically pay the cash by means of online exchange. Along these lines, freelancer connects with the customers to get the task. Give us a chance to perceive any reason why freelance technicians are enlisted for a particular undertaking. 
+
+Why Freelance Technicians Hired 
+
+Freelance Technician is only an independently employed proficient, who for the most part keep up and handle the venture or business or now and again pay per venture based occupation frequently note as auspicious or hourly occupation for a particular time. The greater part of the specialized people, nowadays, search for specialized occupations venture premise or hourly premise. A freelancer or a technician freelancer, for the most part, gets paid for his venture based or hourly based work according to the freelance contact. On the off chance that it comes to IT technician on a freelance premise then more often than not they move toward becoming technicians who are in keeping up and in addition repairing the PC frameworks. 
+
+Regular Activities of Freelance Technician 
+
+Regular exercises of a Freelance Technician finishes including keeping up and introducing IT frameworks, gave by the cost gauges, testing of the most recent or old PCs, repairing imperfection hardware, and updating programming. For different technicians like a substance engineer, website specialist or web designer, it relies on the undertaking sort and venture challenges. They generally get paid according to the need of the work, specifically or by implication from the customer's end. To total it up, one might say that it is a great job nowadays, and numerous engineers, originators and IT experts are setting their feet into it.
+
+Know more here [innovative field engineer](https://www.fieldengineer.com/blogs/innovative-field-engineer/)
