@@ -24,4 +24,4 @@ Authoritative Process Assets
 
 Authoritative Process Assets are existing procedures, techniques, and verifiable data. They enable the undertaking to profit by past organization encounter. From PMP Exam point of view, it is prudent to think about these as given procedures, methodology, and authentic data.
 
-Know more at [project statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more at [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
