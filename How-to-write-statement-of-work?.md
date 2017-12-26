@@ -1,0 +1,7 @@
+It's difficult to precisely foresee the correct measure of time and assets important to finish an undertaking. In any case, a statement of work can be created such that it underpins adaptability and development for both the undertaking and the group's members. No less than, a SOW ought to contain statements of reason and extension: point by point portrayals of the coveted final product and the assets considered vital for consummation.
+
+ A rundown of expectations, in as incredible detail, as could reasonably be expected, should diagram particular results and anticipated due dates. Cost and spending statements ought to mirror the concurred cost of the venture, any emergency courses of action, and punishments for neglecting to achieve particular developments. A solid statement of work ought to likewise address any known limitations or suspicions while setting up a particular chain of duty regarding venture components. 
+
+In venture administration settings, a statement of work gives a pattern level of responsibility for all gatherings associated with an undertaking. Certain groups want to ponder a statement of work to manage choices about potential changes or staffing issues. Should a venture advance past the first statement of work, partners can be gotten back to the bartering table to either recommit deeply SOW or to concur upon revisions.
+
+Know more details here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
