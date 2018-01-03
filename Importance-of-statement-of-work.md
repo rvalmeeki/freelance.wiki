@@ -16,4 +16,4 @@ Truth be told, describing decisively what is to be refined will most likely be t
 
 While it is often the neglected bit of an assertion, a reasonable Statement of Work is the most fundamental progress for ensuring that the wander or program fulfills what was arranged and gets best a motivating force for money.
 
-Know more here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
