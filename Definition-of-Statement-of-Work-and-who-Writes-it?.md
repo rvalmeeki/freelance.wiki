@@ -34,4 +34,4 @@ This procedure is completed by the accompanying parts:
 
 SOW is often made by utilizing unique work formats. Such layouts contain the data required to start an undertaking and make a statement of work rapidly. With the assistance of venture administration software, SOW layouts are planned in a couple of mouse clicks. Those running IT anticipates realizing that IT anticipate improvement is totally in light of utilizing SOW layouts.
 
-Know more here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
