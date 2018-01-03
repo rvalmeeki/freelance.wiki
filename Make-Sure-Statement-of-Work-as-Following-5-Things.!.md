@@ -28,4 +28,4 @@ So, the key thing to concentrate on in a SOW is the distinctions. The additional
 
 Reception designs are often an idea in retrospect; forgot or limited in 90+% of SOWs I have seen. You became tied up with the estimation of the item yet now you have to concentrate on how you will get the esteem. Holding back here can have significantly more prominent expenses not far off. While it is at last your duty to lead the selection, let the specialists give the direction. Selection arranging begins toward the start of each undertaking with legitimate correspondence arranging, advertising, champion development, partner inclusion, taking off preparing plans, and so on. The extra exertion here will be significant to the general achievement and ROI of your undertaking. Characterize the proper sum in view of the business results and vision, however ensure you have an unmistakable blueprint of how selection arranging will be conveyed.
 
-Find more at [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Find more at [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
