@@ -8,4 +8,4 @@ IT expert on an independent premise
 
 Life as a consultant or independent specialist accompanies immense a considerable measure of adaptability yet in addition with its own particular arrangement of difficulties, such as keeping customers upbeat and adjusting various things in the meantime is essential. The life isn't so natural yet sufficiently hard, venture due date weight is there. As a consultant, you have to finish the venture in time. A specialist or a freelance technician expert consultant, by and large, gets paid for his undertaking based or hourly based work according to the independent contact. In the event that it comes to IT expert on an independent premise then more often than not they progress toward becoming specialists who are in keeping up and in addition repairing the PC frameworks.
 
-Find information on [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Find information on [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
