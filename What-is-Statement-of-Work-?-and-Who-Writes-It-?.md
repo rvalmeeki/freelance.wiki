@@ -23,4 +23,4 @@ Keeping in mind the end goal to adequately make, favor and take after a statemen
 
 SOW is often made by utilizing unique work layouts. Such formats contain the data required to start a task and make a statement of work rapidly. With the assistance of task administration software, SOW formats are planned in a couple of mouse clicks. Those running IT anticipates realizing that IT anticipate advancement is totally in view of utilizing SOW formats.
 
-Know more here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
