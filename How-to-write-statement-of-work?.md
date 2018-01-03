@@ -4,4 +4,4 @@ It's difficult to precisely foresee the correct measure of time and assets impor
 
 In venture administration settings, a statement of work gives a pattern level of responsibility for all gatherings associated with an undertaking. Certain groups want to ponder a statement of work to manage choices about potential changes or staffing issues. Should a venture advance past the first statement of work, partners can be gotten back to the bartering table to either recommit deeply SOW or to concur upon revisions.
 
-Know more details here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more details here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
