@@ -6,4 +6,4 @@ The statement of work should fill in as a graph for the endeavor with clear term
 
 Focus on targets and desires, yet surrender some flexibility with respect to the process. "It is often better not to explicitly portray the strategy by which you will satisfy the outcomes in an abundance of detail," Dye says. "This can incite unnecessary work for you, an unneeded cost for the client, and truly hamper the flexibility that would best serve your client. For example, you concentrate on coordinating 12 interviews when, after six gatherings, you've collected all that could be required information."
 
-Know more here [https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/](what is sow)
+Know more here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
