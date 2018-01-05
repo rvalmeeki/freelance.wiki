@@ -1,0 +1,11 @@
+Before diving deep into the freelancing world, we should know about freelance consulting or the work of a freelance technician. The freelance technician knew as freelance computer technicians or the freelancer working on some projects. They generally charge on project-based, for example, a freelance content writer works on the project basis or pay per article or blog basis, after completing the work, when he or she submits the client usually pay the money via online transfer. This way freelancer gets in touch with the clients to get the project. Let us see why freelance technicians are hired for a specific project. 
+
+Why Freelance Technicians Hired
+
+Freelance Technician is nothing but a self-employed professional, who generally maintain as well as handle the project or business or sometimes pay per project based job often note as timely or hourly job for a specific time. Most of the technical persons, these days, look for technical jobs project basis or hourly basis. A freelancer or a technician freelancer generally gets paid for his project-based or hourly based work as per the freelance contact. If it comes to IT technician on a freelance basis then most of the time they become technicians who are in maintaining as well as repairing the computer systems. 
+
+Usual Activities of Freelance Technician 
+
+Usual activities of a Freelance Technician completes including maintaining and installing IT systems, provided by the cost estimates, testing of the latest or old computers, repairing defect equipment, as well as upgrading software. For other technicians like the content developer, web designer or web developer, it depends on the project type and project difficulties. They usually get paid as per the need of the work, directly or indirectly from the clients' end. To sum it up, it can be said that it is a good job these days, and many developers, designers, and IT professionals are setting their feet into it.                      
+
+Know more here [innovative field engineer](https://www.fieldengineer.com/blogs/innovative-field-engineer/)
